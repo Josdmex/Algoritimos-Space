@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Algorítimo Space</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo"><h1>Algorítimo Space</h1></div>
+
+            <ul class="nav-itens">
+                <li><a>Desconto</a></li>
+                <li><a>Alg.1</a></li>
+                <li><a>Alg.2</a></li>
+                <li><a>Alg.3</a></li>
+            </ul>
+
+    </header>
+    <section class="banner">
+        <h1 class="title-banner">
+            JÁ FEZ <br>
+            SEU ALGORÍTIMO?
+        </h1>
+        <p>VEJA SEUS ALGORÍTIMOS ABAIXO</p>
+
+    </section>
+
+    <! -- Desconto -->
+    <section id="desconto" class="card">
+        <h2>Calculo de desconto</h2>
+        <input type="number" id="valorservico" placeholder="Digite o valor">
+        <button onclick="calcularDesconto()">Calcular</button>
+        <p id="resultadodesconto"></p>
+    </section>
+    
+    <section id="algoritimohoje">
+        <h2>Algorítimos Hoje 👇</h2>
+    </section>
+    <! Alg.1 --> 
+    <section id="salario" class="card">
+        <h2>Calculo aumento de salário</h2>
+        <input type="number" id="salarioatual" placeholder="Digite o seu salário">
+        <button onclick="calcularAumento()">Calcular</button>
+        <p id="resultadofinal"></p>
+    </section>  
+    
+    <! Alg.2 --> 
+    <section id="salario2" class="card">
+        <h2>Calculo aumento de salário 2</h2>
+        <input type="number" id="salarioatual2" placeholder="Digite o salário">
+        <input type="number" id="aumento" placeholder="Digite o aumento">
+        <button onclick="calcularAumento2()">Calcular</button>
+        <p id="resultadofinal2"></p>
+    </section>
+
+    <! Alg.3 --> 
+    <section id="racaogato" class="card">
+        <h2>Calculo de ração para gatos</h2>
+        <input type="number" id="kgsaco" placeholder="Digite quantos quilos tem o saco">
+        <input type="number" id="qtdgrama" placeholder="Digite quantas gramas para cada gato">
+        <button onclick="calculargato()">Calcular</button>
+        <p id="resultadogato"></p>
+    </section>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>

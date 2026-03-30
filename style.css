@@ -1,0 +1,102 @@
+* {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body{
+    margin: 0;
+    margin-bottom: 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(115, 25, 93);
+}
+
+.logo {
+    display: flex;
+    font-size: 15px;
+    color: white;
+    font-weight: 600;
+    margin-left: 40px;
+}
+
+.nav-itens {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    text-decoration: none;
+    color: white;
+    margin-right: 40px;
+}
+
+nav-itens li:hover{
+    color: orange;
+}
+
+.banner {
+    margin-left: 40px;
+}
+
+.title-banner {
+    font-size: 60px;
+}
+
+.card {
+    margin-top: 20px;
+    margin-left: 40px;
+    width: 40vh;
+    height: 22vh;
+    background-color: rgb(255, 242, 242);
+    border-radius: 10px;
+    border: solid 1px rgb(219, 219, 219);
+    text-align: center;
+}
+
+#salario2 {
+    height: 29vh;
+}
+
+#racaogato {
+    height: 31vh;
+}
+#kgsaco {
+    margin-right: 75px;
+    margin-bottom: 5px;
+}
+
+#salarioatual2 {
+    margin-right: 75px;
+    margin-bottom: 5px;
+}
+
+button {
+    height: 40px;
+    border-radius: 8px;
+    background-color: rgb(115, 25, 93);
+    color: white;
+    transition: all 0.5s;
+}
+
+button:hover {
+    transform: scale(1.1);
+    cursor: pointer;
+}
+
+button:active {
+    transform: scale(0.9);
+}
+
+input {
+    height: 20px;
+    border-radius: 6px;
+}
+
+#algoritimohoje {
+    margin-top: 60px;
+    margin-left: 40px;
+}
+
+
+
